@@ -1,0 +1,141 @@
+/* === lexend deca google fonts === */
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca&display=swap');
+
+/* === css reset === */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+}
+
+/* === color variables === */
+:root{
+    --light-gray: hsl(0, 0%, 95%);
+    --white: hsl(0, 0%, 100%, 0.75);
+    --gold-500: hsl(31, 77%, 52%);
+    --cyan-800: hsl(184, 100%, 22%);
+    --green-950: hsl(179, 100%, 13%);
+}
+
+/* === general style === */
+html{
+    font-size: 15px;
+    font-family: "Lexend Deca", sans-serif;
+    font-Weight: 400;
+}
+
+.lg-text{
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: var(--white);
+}
+
+.md-text{
+    font-size: 1rem;
+    color: var(--white);
+    line-height: 1.5rem;
+}
+
+/*=== body style ===  */
+body{
+    background: var(--light-gray);
+    width: 100%;
+    max-width: 1440px;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    grid-template-areas: 
+    "container"
+    "attribute";
+}
+
+.container{
+    grid-area: container;
+    width: min(800px, 90%);
+    padding: 2rem;
+}
+
+.three-column{
+    width: 100%;
+    display: flex;
+}
+
+.box{
+    width: calc(100%/3);
+    /* height: 400px; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: flex-start;
+    padding: 2.5rem 2rem 2.5rem 3rem;
+    gap: 1rem;
+}
+
+.box img{
+    width: calc(100%/3 - 5px);
+    margin-bottom: 1rem;
+}
+
+
+button{
+    width: calc(100% - 2rem);
+    background: var(--light-gray);
+    text-transform: capitalize;
+    cursor: pointer;
+    border-radius: 1rem;
+    margin-top: 2.5rem;
+    padding: .65rem 1rem;
+}
+
+.box button:hover{
+    background: none;
+    border: 1px solid var(--white);
+    color: var(--white);
+}
+
+.sedans{
+    background: var(--gold-500);
+    border-radius: 5px 0 0 5px;
+}
+
+.sedans button{
+    color: var(--gold-500);
+}
+
+.suvs{
+    background: var(--cyan-800);
+}
+
+.suvs button{
+    color: var(--cyan-800);
+}
+
+.luxury{
+    background: var(--green-950);
+    border-radius: 0 5px 5px 0;
+}
+
+.luxury button{
+    color: var(--green-950);
+}
+
+@media only screen and (max-width:600px){
+    .three-column{
+        flex-wrap: wrap;
+    }
+
+    .box{
+        width: 100%;
+    }
+
+    .sedans{
+        border-radius: 5px 5px 0 0;
+    }
+    
+    .luxury{
+        background: hsl(179, 100%, 13%);
+        border-radius: 0 0 5px 5px;
+    }
+}
